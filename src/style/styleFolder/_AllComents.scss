@@ -1,0 +1,76 @@
+.all_Comment_Block{
+    position: absolute;
+    top:20%;
+    left: 40px;
+    border: 4px solid black;
+    padding: 20px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 20px;
+    gap: 10px;
+   
+   
+}
+.h1{
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+.comment{
+    border: 2px solid black;
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+
+
+
+}
+
+.delate{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+    cursor: pointer;
+
+    &:hover{
+        background-color: darkred;
+    }
+}
+
+.comment-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+
+.comment-item {
+  color: White;
+}
+
+.comment-item.like {
+  color: gold;
+}
+
+.favorite{
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 120px;
+    cursor: pointer;
+
+    &:hover{
+        background-color: darkgreen;
+    }
+}
+

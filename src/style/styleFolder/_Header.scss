@@ -1,0 +1,34 @@
+.header{
+    background-color: rgb(44, 67, 201);
+    padding: 50px ;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    
+
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    li{
+        list-style: none;
+    }
+
+    li a{
+        color: white;
+        text-decoration: none;
+        font-size: 32px;
+        
+    }
+
+    li a:hover{
+        color: black;
+        text-decoration: underline;
+    }
+}
