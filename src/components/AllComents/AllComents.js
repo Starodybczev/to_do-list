@@ -34,6 +34,7 @@ export default function AllComments() {
         onChange={(e) => setSearchName(e.target.value)}
       />
 
+    // filter block
     {filteredComments.length > 0 ? (
   filteredComments.map((item, index) => {
     const styleItem = item.like ? "comment-item like" : "comment-item";
